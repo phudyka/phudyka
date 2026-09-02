@@ -67,12 +67,18 @@ Field-service application for professional pool maintenance: scheduling,
 on-site data entry, water-quality alerts, PDF compliance reports, customer
 portal, offline mode.
 
-Phone, tablet and browser from a single Flutter codebase. **v1.1.0 — private
-beta, 2026 season**, in real-world use.
+Phone, tablet and browser from a single Flutter codebase. **v0.2.0 — closed
+beta on TestFlight and the Play Store closed track, 2026 season**, in
+real-world use by pool professionals.
 
 Continuous integration runs static analysis, Flutter and Deno test suites, SQL
-tests, OSV software composition analysis, DAST and automated PostgreSQL
-backups.
+tests, OSV software composition analysis, DAST and automated PostgreSQL backups
+with restore testing.
+
+Bug intake is automated end to end: the in-app report becomes a Jira ticket
+with its screenshot, through a PostgreSQL trigger calling an Edge Function —
+one channel for all three platforms, since Google Play has no TestFlight
+equivalent.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,supabase,postgres,vercel&theme=dark" />
@@ -96,7 +102,7 @@ backups.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python,dart,php,html,css,bash&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=c,cpp,js,ts,python,dart,php,swift,kotlin,html,css,bash&theme=dark" />
   </a>
 </p>
 
@@ -104,7 +110,7 @@ backups.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,angular,flutter,vite,tailwind,bootstrap&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,angular,flutter,react,redux,threejs,vite,webpack,tailwind&theme=dark" />
   </a>
 </p>
 
@@ -120,7 +126,7 @@ backups.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,git,githubactions,npm,vercel&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=docker,githubactions,nginx,prometheus,grafana,cloudflare,vercel,git&theme=dark" />
   </a>
 </p>
 
@@ -135,7 +141,9 @@ backups.
 <p align="center">
   <sub>
     No icon, and yet central:
-    <b>n8n</b> · <b>Ollama</b> · <b>Codemagic</b> · <b>PostHog</b> ·
+    <b>n8n</b> · <b>Ollama</b> · <b>Supabase Edge Functions</b> ·
+    <b>Codemagic</b> · <b>PostHog</b> · <b>socket.io</b> ·
+    <b>Riverpod</b> · <b>Prisma</b> · <b>x86-64 assembly</b> ·
     <b>ECDSA</b> · <b>openEHR</b> · <b>FHIR</b>
   </sub>
 </p>
@@ -176,10 +184,11 @@ Django, Angular and n8n were all new to me on arrival. All three shipped.
   <img src="https://github.com/phudyka/ft_transcendence/blob/main/ft_transcendence.png" width="100%" alt="Transcendence"/>
 </a>
 
-**Multiplayer Pong** • Real-time chat • OAuth • User profiles
+**Multiplayer Pong on a microservice architecture** • Django + Node services
+behind Nginx • socket.io • Three.js • Prometheus, Grafana, Alertmanager
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,react,postgres&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=django,nodejs,threejs,nginx,grafana,postgres&theme=dark" />
 </p>
 
 <p align="center">
