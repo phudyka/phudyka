@@ -46,7 +46,8 @@ with no outbound network path — a property of the installation, demonstrable i
 the room. Pricing is computed by a deterministic script and never by the model,
 which is what neutralises prompt injection.
 
-First delivery: **ETS Maria**, a pool company trading since 1937.
+First customer signed: **ETS Maria**, a pool company trading since 1937.
+The agent is built; installation is still ahead.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,docker,linux,postgres&theme=dark" />
