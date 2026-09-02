@@ -2,7 +2,7 @@
 
 # Paul Hudyka
 
-**Agents IA sur-mesure & logiciel métier**
+**Web & mobile developer — AI automation**
 
 <p align="center">
   <a href="https://phudyka.github.io">
@@ -11,51 +11,68 @@
   <a href="https://poolcenter.app">
     <img src="https://img.shields.io/badge/PoolCenter-poolcenter.app-0ea5e9?style=for-the-badge&logo=flutter&logoColor=white"/>
   </a>
-  <a href="mailto:contact.halfred@gmail.com">
-    <img src="https://img.shields.io/badge/Contact-contact.halfred@gmail.com-d1442f?style=for-the-badge&logo=maildotru&logoColor=white"/>
+  <a href="mailto:phudyka.dev@gmail.com">
+    <img src="https://img.shields.io/badge/Hiring-phudyka.dev@gmail.com-1f6feb?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
+  <a href="mailto:contact.halfred@gmail.com">
+    <img src="https://img.shields.io/badge/Halfred-contact.halfred@gmail.com-d1442f?style=for-the-badge&logo=maildotru&logoColor=white"/>
+  </a>
+</p>
+
+<p align="center">
+  <sub>
+    Based in France (CET) · working 09:00–18:00 Paris time ·
+    that is <b>00:00–09:00 US Pacific</b>, <b>03:00–12:00 US Eastern</b>,
+    <b>17:00–02:00 Japan</b>, <b>18:00–03:00 Sydney</b><br/>
+    If your team needs someone awake while it sleeps, that is the overlap.
+  </sub>
 </p>
 
 ---
 
-# A Propos
+# About
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 Halfred — Local AI Agents
+### 🤖 Halfred — local AI agents
 
-Conception et déploiement d’agents IA sur-mesure : rédaction assistée,
-automatisation de tâches métier, exploitation des données de l’entreprise.
+Bespoke AI agents designed and deployed as close to the customer as possible:
+assisted writing, business-process automation, use of the company's own data.
 
-L’installation est la plus locale possible. Le modèle tourne sur les machines du
-client, sans chemin réseau vers l’extérieur — une propriété de l’installation,
-vérifiable en rendez-vous.
+The install is deliberately local. The model runs on the customer's machines
+with no outbound network path — a property of the installation, demonstrable in
+the room. Pricing is computed by a deterministic script and never by the model,
+which is what neutralises prompt injection.
 
-Premier client livré : **ETS Maria**, pisciniste niçois en activité depuis 1937.
+First delivery: **ETS Maria**, a pool company trading since 1937.
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,docker,linux,postgres&theme=dark" />
+  <img src="https://skillicons.dev/icons?i=python,docker,linux,postgres&theme=dark" />
 </p>
 
 <p align="center">
   <a href="https://phudyka.github.io/halfred/">
-    <img src="https://img.shields.io/badge/Offres_et_tarifs-181717?style=for-the-badge&logo=readme&logoColor=white"/>
+    <img src="https://img.shields.io/badge/Offers_and_pricing-181717?style=for-the-badge&logo=readme&logoColor=white"/>
   </a>
 </p>
 
 </td>
 <td width="50%" valign="top">
 
-### 🏊 PoolCenter — Saas B2B Piscinistes
+### 🏊 PoolCenter — B2B SaaS for pool professionals
 
-Application métier de gestion d’interventions pour les professionnels de
-l’entretien de piscines : planning, saisie terrain, alertes sanitaires, rapports
-PDF au format carnet sanitaire, portail client, mode hors-ligne.
+Field-service application for professional pool maintenance: scheduling,
+on-site data entry, water-quality alerts, PDF compliance reports, customer
+portal, offline mode.
 
-Mobile, tablette et navigateur depuis une seule base Flutter. **v1.1.0 — bêta
-privée, saison 2026**, utilisée en conditions réelles.
+Phone, tablet and browser from a single Flutter codebase. **v1.1.0 — private
+beta, 2026 season**, in real-world use.
+
+Continuous integration runs static analysis, Flutter and Deno test suites, SQL
+tests, OSV software composition analysis, DAST and automated PostgreSQL
+backups.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=flutter,dart,supabase,postgres,vercel&theme=dark" />
@@ -63,7 +80,7 @@ privée, saison 2026**, utilisée en conditions réelles.
 
 <p align="center">
   <a href="https://phudyka.github.io/poolcenter/">
-    <img src="https://img.shields.io/badge/Le_produit-181717?style=for-the-badge&logo=readme&logoColor=white"/>
+    <img src="https://img.shields.io/badge/The_product-181717?style=for-the-badge&logo=readme&logoColor=white"/>
   </a>
 </p>
 
@@ -73,7 +90,7 @@ privée, saison 2026**, utilisée en conditions réelles.
 
 ---
 
-# 💻 Tech Stack
+# 💻 Tech stack
 
 ### Languages
 
@@ -87,23 +104,23 @@ privée, saison 2026**, utilisée en conditions réelles.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,angular,flutter,vite,tailwind,bootstrap,threejs&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=react,nextjs,angular,flutter,vite,tailwind,bootstrap&theme=dark" />
   </a>
 </p>
 
-### Backend & Database
+### Backend & database
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=nodejs,express,django,fastapi,supabase,postgres,prisma,sqlite,redis,firebase&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=nodejs,express,django,deno,supabase,postgres,prisma&theme=dark" />
   </a>
 </p>
 
-### DevOps & Cloud
+### DevOps & cloud
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,gitlab,npm,ansible,nginx,vercel,gcp,grafana,prometheus&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=docker,git,githubactions,npm,vercel&theme=dark" />
   </a>
 </p>
 
@@ -111,26 +128,43 @@ privée, saison 2026**, utilisée en conditions réelles.
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,windows,ubuntu,wordpress,blender,unreal,vscode,vim,powershell&theme=dark" />
+    <img src="https://skillicons.dev/icons?i=linux,ubuntu,vscode,vim&theme=dark" />
   </a>
+</p>
+
+<p align="center">
+  <sub>
+    No icon, and yet central:
+    <b>n8n</b> · <b>Ollama</b> · <b>Codemagic</b> · <b>PostHog</b> ·
+    <b>ECDSA</b> · <b>openEHR</b> · <b>FHIR</b>
+  </sub>
 </p>
 
 ---
 
-# 🛠️ Missions
+# 🛠️ Work
 
-**GPI France** — mai à novembre 2025
+**GPI France** — May to November 2025 · medical software vendor, blood supply
+chain, customers include university hospitals and the armed forces.
+On-premises deployments with no internet access.
 
-- **KeyMaster** — gestion de licences logicielles : génération et validation des
-  clés par signature ECDSA sur SHA-256, adossées à une API externe. `Django`
-  `Angular` `PostgreSQL`
-- **Remote Monitoring** — POC médical reliant des capteurs Cosinuss° C-MED Alpha
-  à un RAG : conversion des flux JSON vers openEHR et FHIR, détection temps réel
-  des anomalies vitales. `Python` `RAG` `openEHR` `FHIR` `IoT`
+- **KeyMaster** — software licence management: issuing, revoking and
+  administering the whole customer catalogue, replacing a costly third-party
+  product. **ECDSA over SHA-256** chosen to allow **offline authentication** —
+  a hospital validates its licence with no network at all. `Django` `Angular`
+  `PostgreSQL`
+- **Remote Monitoring** — medical telemonitoring proof of concept: in-ear
+  sensor, real-time multi-patient supervision, JSON streams translated into the
+  openEHR and FHIR standards. Delivered in under a month. `n8n` `Python` `RAG`
+  `openEHR` `FHIR` `IoT`
+- **Two internal workshops delivered**: pipeline automation with n8n, and
+  licence generation with KeyMaster, October 2025.
+
+Django, Angular and n8n were all new to me on arrival. All three shipped.
 
 ---
 
-# 🚀 Projets — École 42
+# 🚀 Projects — École 42
 
 <table>
 <tr>
@@ -142,7 +176,7 @@ privée, saison 2026**, utilisée en conditions réelles.
   <img src="https://github.com/phudyka/ft_transcendence/blob/main/ft_transcendence.png" width="100%" alt="Transcendence"/>
 </a>
 
-**Multiplayer Pong Game** • Real-time chat • OAuth • User profiles
+**Multiplayer Pong** • Real-time chat • OAuth • User profiles
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=ts,react,postgres&theme=dark" />
@@ -150,7 +184,7 @@ privée, saison 2026**, utilisée en conditions réelles.
 
 <p align="center">
   <a href="https://github.com/phudyka/ft_transcendence">
-    <img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
@@ -163,7 +197,7 @@ privée, saison 2026**, utilisée en conditions réelles.
   <img src="https://github.com/phudyka/ft_irc/blob/main/ft_irc.png" width="100%" alt="IRC Server"/>
 </a>
 
-**IRC Server RFC 1459** • Channel management • Real-time messaging
+**IRC server, RFC 1459** • Channel management • Real-time messaging
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp&theme=dark" />
@@ -171,7 +205,7 @@ privée, saison 2026**, utilisée en conditions réelles.
 
 <p align="center">
   <a href="https://github.com/phudyka/ft_irc">
-    <img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
@@ -181,13 +215,13 @@ privée, saison 2026**, utilisée en conditions réelles.
 <tr>
 <td width="50%">
 
-### 🎯 Cub3D
+### 🎯 cub3D
 
 <a href="https://github.com/phudyka/cub3d">
   <img src="https://github.com/phudyka/cub3d/blob/main/cub3d.png" width="100%" alt="Cub3D"/>
 </a>
 
-**3D Raycasting Engine** • Wolfenstein-inspired • Weapons & doors
+**Raycasting engine** • Wolfenstein-inspired • Weapons & doors
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c&theme=dark" />
@@ -195,20 +229,20 @@ privée, saison 2026**, utilisée en conditions réelles.
 
 <p align="center">
   <a href="https://github.com/phudyka/cub3d">
-    <img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
 </td>
 <td width="50%">
 
-### 🐚 Minishell
+### 🐚 minishell
 
 <a href="https://github.com/phudyka/minishell">
   <img src="https://github.com/phudyka/minishell/blob/main/minishell.png" width="100%" alt="Minishell"/>
 </a>
 
-**Unix Shell** • Pipes & redirections • Environment variables
+**Unix shell in C** • Pipes & redirections • Environment variables
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=c,bash&theme=dark" />
@@ -216,7 +250,7 @@ privée, saison 2026**, utilisée en conditions réelles.
 
 <p align="center">
   <a href="https://github.com/phudyka/minishell">
-    <img src="https://img.shields.io/badge/View_Code-181717?style=for-the-badge&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/View_code-181717?style=for-the-badge&logo=github&logoColor=white"/>
   </a>
 </p>
 
@@ -224,10 +258,17 @@ privée, saison 2026**, utilisée en conditions réelles.
 </tr>
 </table>
 
+<p align="center">
+  <sub>
+    Common core completed · level 14.25 · 49 of 66 projects validated ·
+    Exam Rank 04, 05 and 06 all passed at 100/100
+  </sub>
+</p>
+
 ---
 
-**Un process qui vous coûte des heures ?**
+**Open to fully remote roles, worldwide.**
 [phudyka.github.io](https://phudyka.github.io) ·
-[contact.halfred@gmail.com](mailto:contact.halfred@gmail.com)
+[phudyka.dev@gmail.com](mailto:phudyka.dev@gmail.com)
 
 </div>
