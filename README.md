@@ -42,12 +42,14 @@ Bespoke AI agents designed and deployed as close to the customer as possible:
 assisted writing, business-process automation, use of the company's own data.
 
 The install is deliberately local. The model runs on the customer's machines
-with no outbound network path — a property of the installation, demonstrable in
-the room. Pricing is computed by a deterministic script and never by the model,
-which is what neutralises prompt injection.
+under Ollama, with no outbound network path — a property of the installation,
+demonstrable in the room. Where a remote API is still called for test
+inference, network access is an allowlist of one domain, ahead of the move to
+fully local inference. Pricing is computed by a deterministic script and never
+by the model, which is what neutralises prompt injection.
 
-First customer signed: **ETS Maria**, a pool company trading since 1937.
-The agent is built; installation is still ahead.
+First prospect: **ETS Maria**, a pool company trading since 1937. Quote issued,
+agent built; the conversation is still going on.
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,docker,linux,postgres&theme=dark" />
