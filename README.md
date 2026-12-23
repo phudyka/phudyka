@@ -48,9 +48,6 @@ inference, network access is an allowlist of one domain, ahead of the move to
 fully local inference. Pricing is computed by a deterministic script and never
 by the model, which is what neutralises prompt injection.
 
-First prospect: **ETS Maria**, a pool company trading since 1937. Quote issued,
-agent built; the conversation is still going on.
-
 <p align="center">
   <img src="https://skillicons.dev/icons?i=python,docker,linux,postgres&theme=dark" />
 </p>
@@ -269,13 +266,6 @@ behind Nginx • socket.io • Three.js • Prometheus, Grafana, Alertmanager
 </td>
 </tr>
 </table>
-
-<p align="center">
-  <sub>
-    Common core completed · level 14.25 · 49 of 66 projects validated ·
-    Exam Rank 04, 05 and 06 all passed at 100/100
-  </sub>
-</p>
 
 ---
 
